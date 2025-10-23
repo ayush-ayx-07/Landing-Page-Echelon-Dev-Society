@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echelon Dev Society | Innovate Together</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      color: #fff;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      scroll-behavior: smooth;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 0.2em;
+      color: #00d4ff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 12px 30px;
+      text-decoration: none;
+      border: 2px solid #00d4ff;
+      border-radius: 30px;
+      color: #00d4ff;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background: #00d4ff;
+      color: #111;
+    }
+    section {
+      padding: 80px 15%;
+      text-align: center;
+    }
+    .about, .activities {
+      background: rgba(255, 255, 255, 0.05);
+      margin: 40px 0;
+      border-radius: 8px;
+      padding: 50px 20px;
+    }
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .member {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+    .member h4 {
+      color: #00d4ff;
+    }
+    footer {
+      background: #081b23;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2em; }
+      section { padding: 60px 10%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Echelon Dev Society</h1>
+    <p>Where Ideas Ignite and Innovation Thrives</p>
+    <a href="#join" class="btn">Join the Society</a>
+    <a href="#events" class="btn">Explore Events</a>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>The Echelon Dev Society is a student-led community passionate about technology, coding, and innovation. 
+       Our goal is to empower developers through mentorship, hackathons, and creative projects to develop impactful solutions.</p>
+  </section>
+
+  <section class="activities" id="activities">
+    <h2>What We Do</h2>
+    <p>We host hackathons, technical workshops, and coding challenges that encourage creativity, collaboration, and excellence.</p>
+    <ul style="list-style:none; margin-top:20px;">
+      <li>• Hackathons & Ideathons</li>
+      <li>• Tech Workshops & Bootcamps</li>
+      <li>• Open-Source Development</li>
+      <li>• Mentorship & Networking</li>
+    </ul>
+  </section>
+
+  <section id="team">
+    <h2>Meet Our Team</h2>
+    <div class="team">
+      <div class="member">
+        <h4>Devansh Jagtap</h4>
+        <p>Operations Manager</p>
+      </div>
+      <div class="member">
+        <h4>Jigyarth Sharma</h4>
+        <p>Operations Manager</p>
+      </div>
+      <div class="member">
+        <h4>Atharva Thakur</h4>
+        <p>Technical Core</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <h2>Join the Movement</h2>
+    <p>Whether you’re new to development or a seasoned coder, there’s a space for you at Echelon Dev Society.</p>
+    <a href="#" class="btn">Register Now</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Echelon Dev Society | Echelon Institute of Technology, Faridabad</p>
+    <p>Connect: LinkedIn | Instagram | GitHub | Discord</p>
+  </footer>
+</body>
+</html>
